@@ -619,6 +619,12 @@ class ConsoleText(tk.Text):
             if m[0] != '_' and m not in ('config', 'configure'):
                 setattr(self, m, getattr(self.frame, m))
 
+    def write(self, text):
+        self.configure(state='normal')
+        self.insert(tk.END, str(text))
+        self.see(tk.END)
+        self.configure(state='disabled')
+
 
 class BrandStripe(tk.Canvas):
     """Filete de marca: Birome · Malvón · Yema, separa el encabezado del contenido."""

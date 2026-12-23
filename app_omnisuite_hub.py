@@ -401,6 +401,16 @@ class OmniSuiteApp:
 
         hub_list = [
             (
+                "OmniVideo Studio (Suite Unificada)",
+                "Mejora + Fluidez 60fps + Escalar 4K + Cadena",
+                "🚀 Nuevo: los 3 motores de video unificados en 1 pasada sin pérdida.",
+                "OmniVideo Studio",
+                "OmniVideo Studio.exe",
+                ["Lanzar OmniVideo Studio.bat"],
+                "app_omnivideo_studio.py",
+                "omnivideo"
+            ),
+            (
                 "OmniBoost Studio",
                 "Video Booster Ultra & Restauración",
                 "🎬 Cine, animación 3D, CGI y tomas de IA.",

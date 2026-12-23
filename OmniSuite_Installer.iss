@@ -70,7 +70,7 @@ Source: "{#Raiz}\Instaladores\03 Upscaler\Portable\OmniScale Studio Portable\*";
 Source: "{#Raiz}\Instaladores\01 Video Booster\Portable\OmniBoost Studio Portable\bin\*"; DestDir: "{app}\OmniScale Studio\bin"; Flags: ignoreversion recursesubdirs createallsubdirs; Components: omniscale
 
 ; 5. Transcriptor Local
-Source: "{#Raiz}\Instaladores\04_Transcriptor\Portable\Transcriptor_Portable\*"; DestDir: "{app}\Transcriptor"; Flags: ignoreversion recursesubdirs createallsubdirs; Components: transcriptor
+Source: "{#Raiz}\Instaladores\04 Transcriptor\Portable\Transcriptor Portable\*"; DestDir: "{app}\Transcriptor"; Flags: ignoreversion recursesubdirs createallsubdirs; Components: transcriptor
 
 [Icons]
 ; Menú Inicio
